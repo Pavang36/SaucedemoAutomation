@@ -1,0 +1,14 @@
+
+<suite name="SauceDemo Suite" verbose="1">
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+        <listeners>
+    <listener class-name="listeners.TestListener"/>
+    <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    <listener class-name="listeners.ExtentTestListener"/>
+</listeners>
+</test>
+</suite>
+
