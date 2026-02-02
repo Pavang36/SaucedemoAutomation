@@ -2,7 +2,6 @@ package pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-
 import io.qameta.allure.Step;  
 
 public class CheckoutPage {
